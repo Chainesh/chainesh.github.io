@@ -63,6 +63,11 @@ h1 { font-size: 52px; font-weight: 600; line-height: 1.15; letter-spacing: -1.6p
 .lede { color: var(--muted); margin-top: 8px; font-size: 16px; line-height: 1.65; }
 .lede a.person { color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
 .lede a.person:hover { color: var(--blue); text-decoration-color: currentColor; }
+/* the two research approaches under the bio */
+.approaches { list-style: none; padding: 0; margin: 6px 0 4px; color: var(--muted); font-size: 16px; line-height: 1.65; }
+.approaches li { position: relative; padding-left: 20px; margin-top: 6px; }
+.approaches li::before { content: ""; position: absolute; left: 3px; top: .62em; width: 8px; height: 8px; border-radius: 2px; background: var(--blue); }
+.approaches li.a-discovery::before { background: var(--red); }
 .links { display: flex; flex-wrap: wrap; column-gap: 23px; font-size: 14px; font-weight: 600; margin-top: 3px; }
 .links a { display: inline-flex; align-items: center; min-height: 44px; }
 
@@ -191,6 +196,7 @@ h2 { font-size: 28px; line-height: 1.25; letter-spacing: -.55px; font-weight: 60
   .photo figcaption { display: none; }
   .intro .lede { grid-column: 1 / -1; font-size: 15px; margin-top: 12px; }
   .intro .lede + .lede { margin-top: 8px; }
+  .approaches { grid-column: 1 / -1; font-size: 15px; }
   .links { grid-column: 1 / -1; column-gap: 20px; font-size: 13px; margin-top: 2px; }
 
   .strip { gap: 8px; font-size: 13px; padding: 5px 0; flex-wrap: wrap; }
