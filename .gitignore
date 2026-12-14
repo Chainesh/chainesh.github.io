@@ -19,3 +19,6 @@ vendor
 # Python bytecode from bin/ helper scripts
 __pycache__/
 *.pyc
+
+# downloaded paper files used to make thumbnails (not part of the site)
+_figs/

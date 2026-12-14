@@ -1,58 +1,35 @@
 # chainesh.github.io
 
-My academic website, built on the [al-folio](https://github.com/alshedivat/al-folio) Jekyll template (MIT licence).
-Most of the setup is already done. You only need the steps below.
+My personal research website: one static page, no build step.
+GitHub Pages serves the files exactly as they are in this folder.
 
-## Where everything lives
-
-| What                     | File                                                     |
-| ------------------------ | -------------------------------------------------------- |
-| Bio on the home page     | `_pages/about.md`                                        |
-| Photo                    | `assets/img/prof_pic.jpg`                                |
-| Publications             | `_bibliography/papers.bib`                               |
-| News items               | `_news/announcement_*.md` (one file per item)            |
-| Projects                 | `_projects/*.md`                                         |
-| CV page                  | `_data/cv.yml`, plus your PDF at `assets/pdf/cv.pdf`     |
-| Email / GitHub / Scholar | `_data/socials.yml`                                      |
-| Site name, URL, settings | `_config.yml`                                            |
-
-## Fill in before publishing
-
-Everything comes from your CV, apart from these:
-
-1. **`assets/img/prof_pic.jpg`**: replace it with your photo (square, about 600×600). It's a "CG" placeholder for now.
-2. **`_data/socials.yml`**: uncomment `scholar_userid` and add your Google Scholar ID.
-3. **`_news/`**: the months are approximate for the NeurIPS, RLC, AAMAS, RLDM and IBM items. Correct them if you know the exact dates.
-4. **`assets/pdf/cv.pdf`**: whenever you update your CV, replace this file too.
-
-## Publish on GitHub Pages (free, at https://chainesh.github.io)
-
-1. On GitHub, create a new **public** repository named exactly `Chainesh.github.io`. Leave it empty, with no README.
-2. Run these commands in Terminal:
-
-   ```bash
-   cd ~/Desktop/chainesh_website
-   git init
-   git add .
-   git commit -m "Initial site"
-   git branch -M main
-   git remote add origin https://github.com/Chainesh/Chainesh.github.io.git
-   git push -u origin main
-   ```
-
-3. In the repo, go to **Settings → Actions → General → Workflow permissions**. Choose **Read and write permissions** and save.
-4. Go to the **Actions** tab. The "Deploy site" workflow builds the site in about 3–5 minutes and pushes the result to a `gh-pages` branch. If it ran before you changed the permission in step 3, re-run it.
-5. Go to **Settings → Pages → Build and deployment**. Set the source to **Deploy from a branch**, choose `gh-pages` and `/ (root)`, then save.
-
-The site will be live at https://chainesh.github.io a minute later. After that, every `git push` rebuilds it automatically.
-
-## Preview on your Mac (optional)
-
-This needs Ruby 3.3 or newer. You can install it with `brew install ruby`.
-
-```bash
-bundle install
-bundle exec jekyll serve
+```
+index.html           the whole site: bio, publications, updates, education, contact
+assets/site.css      all styling (colours are at the top, under :root)
+assets/favicon.svg   browser tab icon
+assets/img/          photo (prof_pic.jpg) and any paper figures you add
+assets/pdf/cv.pdf    CV linked from the page
+.nojekyll            tells GitHub Pages to serve the files as they are
 ```
 
-Then open http://localhost:4000.
+## Preview
+Double-click `index.html` to open it in your browser. What you see is what goes online.
+
+## Common edits (all in index.html)
+- **New paper:** copy one `<article class="pub">…</article>` block, paste it at the top of the
+  Publications list, and edit the venue, title, authors, summary and links.
+- **Paper figure instead of the venue tile:** save the image as `assets/img/NAME.jpg`, then inside
+  that paper's `<a class="tile" …>` link add `<img src="assets/img/NAME.jpg" alt="short description">`.
+- **New update:** add a `<li>` at the top of the Updates list. Move the oldest one down into
+  "Earlier updates" so four stay visible.
+- **New CV:** replace `assets/pdf/cv.pdf`.
+
+## Publish
+```bash
+git add -A
+git commit -m "Update site"
+git push
+```
+The change is live about a minute later. Press Cmd + Shift + R to skip the cached copy.
+
+GitHub Pages setting: Settings → Pages → Deploy from a branch → `main` / `(root)`.
