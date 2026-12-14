@@ -4,20 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chainesh Gautam · Reinforcement Learning</title>
-  <meta name="description" content="Chainesh Gautam, Research Assistant at IIIT Bangalore working on reinforcement learning: multi-agent RL, offline RL and Decision Transformers.">
+  <meta name="description" content="Chainesh Gautam, Research Assistant at IIIT Bangalore working on reinforcement learning: value learning, policy improvement and multi-agent coordination.">
   <meta name="author" content="Chainesh Gautam">
   <meta name="theme-color" content="#fafbfd">
   <link rel="canonical" href="https://chainesh.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Chainesh Gautam · Reinforcement Learning">
-  <meta property="og:description" content="Multi-agent RL, offline RL and Decision Transformers. IIIT Bangalore.">
+  <meta property="og:description" content="Value learning, policy improvement and multi-agent coordination. IIIT Bangalore.">
   <meta property="og:image" content="https://chainesh.github.io/assets/img/prof_pic.jpg">
   <meta property="og:url" content="https://chainesh.github.io/">
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/site.css">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Chainesh Gautam","url":"https://chainesh.github.io/","jobTitle":"Research Assistant","affiliation":{"@type":"CollegeOrUniversity","name":"International Institute of Information Technology Bangalore"},"sameAs":["https://github.com/Chainesh","https://www.linkedin.com/in/chaineshg/"],"knowsAbout":["Reinforcement Learning","Multi-Agent Reinforcement Learning","Offline Reinforcement Learning","Decision Transformers"]}
+  {"@context":"https://schema.org","@type":"Person","name":"Chainesh Gautam","url":"https://chainesh.github.io/","jobTitle":"Research Assistant","affiliation":{"@type":"CollegeOrUniversity","name":"International Institute of Information Technology Bangalore"},"sameAs":["https://github.com/Chainesh","https://www.linkedin.com/in/chaineshg/"],"knowsAbout":["Reinforcement Learning","Policy Improvement","Multi-Agent Reinforcement Learning","Offline Reinforcement Learning"]}
   </script>
 </head>
 <body id="top">
@@ -43,10 +43,10 @@
     <div class="intro-text">
       <p class="kicker">IIIT Bangalore · Reinforcement Learning</p>
       <h1 id="name">Chainesh Gautam</h1>
-      <p class="lede">Hi! I'm Chainesh Gautam, currently a Research Assistant at IIIT Bangalore, working with <a class="person" href="https://scholar.google.com/citations?user=nx4NlpsAAAAJ">Prof. Raghuram Bharadwaj Diddigi</a> on (MA)RL, where I also completed my MS by Research under his supervision.</p>
-      <p class="lede">During my Master's, I was a Research Intern at IBM Research, working with <a class="person" href="https://scholar.google.com/citations?user=1QlrvHkAAAAJ">Dr. Chandramouli Kamanchi</a> and <a class="person" href="https://scholar.google.com/citations?user=dDpul0QAAAAJ">Dr. Pankaj Dayama</a>. This collaboration later extended to 1.5 years, during which I worked on time-series foundation models and Decision Transformers. I also worked with <a class="person" href="https://scholar.google.com/citations?user=X5zV3s8AAAAJ">Prof. Gugan Thoppe</a> at the Indian Institute of Science (IISc) on scaling reliable policy iteration (RPI). During my undergraduate studies, I interned at the Centre for Artificial Intelligence and Robotics (CAIR), DRDO, working on computer vision for drone detection and tracking.</p>
-      <p class="lede">My research interests lie broadly in reinforcement learning, especially in making <span class="purple">(MA)RL</span> and <span class="blue">offline RL</span> work at scale. I'm particularly interested in how agents can <span class="blue">learn from large amounts of existing experience</span>, <span class="purple">improve through interaction with other agents</span>, and <span class="red">acquire capabilities that generalize across tasks and environments</span>. I believe understanding these problems is an important step toward building more general-purpose AI systems.</p>
-      <p class="lede">My previous research has explored policy improvement, policy representations and transfer, and the reliability of transformer-based offline RL algorithms.</p>
+      <p class="lede">I'm a Research Assistant at IIIT Bangalore, working with <a class="person" href="https://scholar.google.com/citations?user=nx4NlpsAAAAJ">Prof. Raghuram Bharadwaj Diddigi</a> on (MA)RL, where I also completed my MS by Research.</p>
+      <p class="lede">I've largely been associated with IIIT Bangalore, IISc and IBM Research, where I've worked on policy improvement, policy representations and transfer, and the reliability of transformer-based offline RL. More in my <a href="assets/pdf/cv.pdf">CV</a>.</p>
+      <p class="lede">My research interests in RL lie in understanding the fundamental properties of <span class="blue">value learning</span> and <span class="purple">policy improvement</span>, and using these insights to design better algorithms that scale.</p>
+      <p class="lede">I am also interested in coordination problems in multi-agent RL. My longer-term goal is systems in which agents <span class="red">collectively discover, refine and build upon learning algorithms</span>, starting with policy improvement rules. Each agent could specialize in one component, such as a learning objective, an exploration strategy or a policy improvement rule, and share what it finds with the others. That makes the discovery process itself a coordination problem: deciding who searches for what, how findings are shared, and whose contribution improved the result.</p>
       <div class="links" aria-label="Profiles">
         <a href="mailto:chainesh2k@gmail.com">Email</a>
         <a href="assets/pdf/cv.pdf">CV</a>
@@ -63,7 +63,7 @@
   <!-- ============ RESEARCH STRIP ============ -->
   <section class="strip" aria-label="Research interests">
     <span class="strip-label">Research</span>
-    <p><span class="blue">Experience</span><span aria-hidden="true"> → </span><span class="purple">Interaction</span><span aria-hidden="true"> → </span><span class="red">Generalization</span><span class="strip-note"> · Making RL work at scale.</span></p>
+    <p><span class="blue">Value learning</span><span aria-hidden="true"> → </span><span class="purple">Policy improvement</span><span aria-hidden="true"> → </span><span class="red">Collective discovery</span><span class="strip-note"> · Better RL algorithms that scale.</span></p>
     <a href="https://arxiv.org/abs/2609.31586">Read TGDT <span aria-hidden="true">↗</span></a>
   </section>
 
@@ -169,7 +169,7 @@
         </div>
         <div class="pub-body">
           <p class="pub-authors"><strong>Chainesh Gautam</strong>, Raghuram Bharadwaj Diddigi</p>
-          <p class="pub-summary">Aligns natural-language instructions with RL policy weights in a shared embedding space, so expert behaviours can be retrieved and transferred from a task description.</p>
+          <p class="pub-summary">Aligns natural-language instructions with RL policy weights in a shared embedding space, so expert behaviors can be retrieved and transferred from a task description.</p>
           <div class="pub-links"><a href="https://arxiv.org/abs/2512.01616">Paper <span aria-hidden="true">↗</span></a></div>
         </div>
       </article>
