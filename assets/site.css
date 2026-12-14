@@ -47,11 +47,7 @@ strong { color: var(--ink); font-weight: 600; }
 .topbar-inner { min-height: 60px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .brand { color: var(--ink); font-weight: 600; font-size: 15px; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; }
 .brand:hover { color: var(--ink); text-decoration: none; }
-.brand-mark { display: flex; align-items: flex-end; gap: 3px; height: 18px; }
-.brand-mark b { display: block; width: 4px; border-radius: 1px; }
-.brand-mark b:nth-child(1) { height: 8px;  background: var(--blue); }
-.brand-mark b:nth-child(2) { height: 13px; background: var(--purple); }
-.brand-mark b:nth-child(3) { height: 18px; background: var(--red); }
+.brand-mark { width: 22px; height: 22px; flex: none; }
 .topnav { display: flex; gap: 23px; font-size: 14px; }
 .topnav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); }
 .topnav a:hover { color: var(--blue); }

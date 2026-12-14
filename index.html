@@ -26,7 +26,7 @@
 <!-- ============ TOP BAR ============ -->
 <header class="topbar">
   <div class="wrap topbar-inner">
-    <a class="brand" href="#top" aria-label="Chainesh Gautam, back to top"><span class="brand-mark" aria-hidden="true"><b></b><b></b><b></b></span>Chainesh Gautam</a>
+    <a class="brand" href="#top" aria-label="Chainesh Gautam, back to top"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2458c4"/><stop offset=".5" stop-color="#7951b0"/><stop offset="1" stop-color="#c53e51"/></linearGradient></defs><circle cx="16" cy="16" r="11" fill="none" stroke="url(#bm)" stroke-width="2.2"/><circle cx="16" cy="16" r="3.6" fill="#202737"/><circle cx="16" cy="5" r="3" fill="#2458c4"/><circle cx="25.5" cy="21.5" r="3" fill="#c53e51"/><circle cx="6.5" cy="21.5" r="3" fill="#7951b0"/></svg>Chainesh Gautam</a>
     <nav class="topnav" aria-label="Sections">
       <a href="#about">About</a>
       <a href="#publications">Publications</a>
@@ -47,8 +47,8 @@
       <p class="lede">I've largely been associated with IIIT Bangalore, IISc and IBM Research, where I've worked on policy improvement, policy representations and transfer, and transformer-based offline RL. For more, see my <a href="assets/pdf/cv.pdf">CV</a>.</p>
       <p class="lede">My research interests lie in developing principled RL algorithms, through two complementary approaches:</p>
       <ul class="approaches">
-        <li class="a-principles">Understanding fundamental problems in <span class="blue">value learning</span> and <span class="purple">policy improvement</span>, designing algorithms from first principles, and scaling them to address challenges in deep RL.</li>
-        <li class="a-discovery"><span class="red">Automatically discovering better RL algorithms</span> through collective learning and multi-agent coordination.</li>
+        <li class="a-principles">Designing scalable deep RL algorithms from first principles, starting from the fundamental challenges in <span class="blue">value learning</span> and <span class="purple">policy improvement</span>.</li>
+        <li class="a-discovery"><span class="red">Automatically discovering RL algorithms</span> through collective learning and multi-agent coordination, where agents specialize in different algorithmic components and build upon each other's findings.</li>
       </ul>
       <div class="links" aria-label="Profiles">
         <a href="mailto:chainesh2k@gmail.com">Email</a>
@@ -93,14 +93,14 @@
         <div class="pub-body">
           <p class="pub-authors"><strong>Chainesh Gautam</strong>, Raghuram Bharadwaj Diddigi, Chandramouli Kamanchi, Pankaj Dayama, Sumanta Mukherjee, Kameshwaran Sampath</p>
           <p class="pub-summary">Decision Transformers fail on long rollouts once their context drifts away from the data. TGDT uses next-state prediction error as a reliability signal to filter context windows before ranking actions by value.</p>
-          <div class="pub-links"><a href="https://arxiv.org/abs/2609.31586">Paper <span aria-hidden="true">↗</span></a></div>
+          <div class="pub-links"><a href="https://arxiv.org/abs/2609.31586">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/Chainesh/Trust-Guided-Decision-Transformer">Code <span aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
       <article class="pub">
         <figure class="pub-visual">
-          <a class="tile t-blue" href="https://openreview.net/pdf?id=YvY0f8aVJP" aria-label="Context-Aware Decision Transformer on OpenReview"><span class="tile-venue">RLC</span><span class="tile-year">2026 · WORKSHOP</span></a>
-          <figcaption>Stochastic environments</figcaption>
+          <a class="tile fig" href="https://openreview.net/pdf?id=YvY0f8aVJP" aria-label="Context-Aware Decision Transformer on OpenReview"><img src="assets/img/fig-cadt.webp" width="658" height="312" alt="Context C_t either appends a likely next observation or resets on a surprising one." loading="lazy"></a>
+          <figcaption>Append or reset the context</figcaption>
         </figure>
         <div class="pub-head">
           <p class="pub-venue">RLC 2026 · RL in Big Worlds workshop</p>
@@ -125,14 +125,14 @@
         <div class="pub-body">
           <p class="pub-authors">Phani Pavan Kambhampati, <strong>Chainesh Gautam</strong>, Jagan Palaniswamy, Madhav Rao</p>
           <p class="pub-summary">Gym environments for upper-limb rehabilitation that model patient–robot interaction dynamics with clinically meaningful rewards, combined with spiking neural networks.</p>
-          <div class="pub-links"><a href="https://arxiv.org/abs/2512.17841">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/Chainesh/rehabrl">Code <span aria-hidden="true">↗</span></a></div>
+          <div class="pub-links"><a href="https://arxiv.org/abs/2512.17841">Paper <span aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
       <article class="pub">
         <figure class="pub-visual">
-          <a class="tile t-purple" href="https://dl.acm.org/doi/abs/10.65109/KVOL6969" aria-label="Enhanced Deep Q-Learning with Gaussian Mixtures in the ACM Digital Library"><span class="tile-venue">AAMAS</span><span class="tile-year">2026</span></a>
-          <figcaption>Uncertainty-aware value estimation</figcaption>
+          <a class="tile fig" href="https://dl.acm.org/doi/abs/10.65109/KVOL6969" aria-label="Enhanced Deep Q-Learning with Gaussian Mixtures in the ACM Digital Library"><img src="assets/img/fig-gqn.webp" width="831" height="421" alt="Episodic return on six Atari games for DQN, GQN and SoftMoE over two million training steps." loading="lazy"></a>
+          <figcaption>Atari learning curves</figcaption>
         </figure>
         <div class="pub-head">
           <p class="pub-venue">AAMAS 2026 · Extended abstract</p>
@@ -163,8 +163,8 @@
 
       <article class="pub">
         <figure class="pub-visual">
-          <a class="tile fig cover" href="https://arxiv.org/abs/2512.01616" aria-label="CLIP-RL on arXiv"><img src="assets/img/fig-cliprl.webp" width="600" height="599" alt="Grid-world with a robot in the centre and red and blue cylinders, cones and cubes." loading="lazy"></a>
-          <figcaption>Grid-world tasks</figcaption>
+          <a class="tile fig" href="https://arxiv.org/abs/2512.01616" aria-label="CLIP-RL on arXiv"><img src="assets/img/fig-cliprl.webp" width="900" height="496" alt="A task description and a policy are encoded separately and aligned in a shared embedding space." loading="lazy"></a>
+          <figcaption>Language and policies in one space</figcaption>
         </figure>
         <div class="pub-head">
           <p class="pub-venue">RLDM 2025 · Poster</p>
@@ -173,7 +173,7 @@
         <div class="pub-body">
           <p class="pub-authors"><strong>Chainesh Gautam</strong>, Raghuram Bharadwaj Diddigi</p>
           <p class="pub-summary">Aligns natural-language instructions with RL policy weights in a shared embedding space, so expert behaviors can be retrieved and transferred from a task description.</p>
-          <div class="pub-links"><a href="https://arxiv.org/abs/2512.01616">Paper <span aria-hidden="true">↗</span></a></div>
+          <div class="pub-links"><a href="https://arxiv.org/abs/2512.01616">Paper <span aria-hidden="true">↗</span></a><a href="https://github.com/Chainesh/cliprl">Code <span aria-hidden="true">↗</span></a></div>
         </div>
       </article>
 
